@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study AI | Dashboard</title>
+
+    <link rel="stylesheet" href="styles/dashboard.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <aside class="sidebar">
+
+        <h2>🎓 Study AI</h2>
+
+        <ul>
+
+            <li class="active">🏠 الرئيسية</li>
+
+            <li>📚 المواد</li>
+
+            <li>📅 جدول المذاكرة</li>
+
+            <li>📄 الملفات</li>
+
+            <li>📝 الاختبارات</li>
+
+            <li>🤖 المساعد الذكي</li>
+
+            <li>⚙️ الإعدادات</li>
+
+        </ul>
+
+    </aside>
+
+    <main class="content">
+
+        <header>
+
+            <h1>مرحبًا بك 👋</h1>
+
+            <p>ابدأ مذاكرتك الآن وحقق أهدافك.</p>
+
+        </header>
+
+        <section class="cards">
+
+            <div class="card">
+                <h3>📚 المواد</h3>
+                <p>0 مادة</p>
+            </div>
+
+            <div class="card">
+                <h3>📝 الاختبارات</h3>
+                <p>0 اختبار</p>
+            </div>
+
+            <div class="card">
+                <h3>📄 الملفات</h3>
+                <p>0 ملف</p>
+            </div>
+
+            <div class="card">
+                <h3>🏆 نسبة الإنجاز</h3>
+                <p>0%</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="js/dashboard.js"></script>
+
+</body>
+
+</html><section class="subjects">
+
+    <div class="subjects-header">
+        <h2>📚 المواد الدراسية</h2>
+
+        <button id="addSubject">
+            + إضافة مادة
+        </button>
+    </div>
+
+    <div id="subjectList"></div>
+<script src="js/dashboard.js"></script>
+</section><div class="modal" id="subjectModal">
+
+    <div class="modal-box">
+
+        <h2>إضافة مادة جديدة</h2>
+
+        <input
+            type="text"
+            id="subjectName"
+            placeholder="اكتب اسم المادة">
+
+        <div class="buttons">
+
+            <button id="saveSubject">
+                حفظ
+            </button>
+
+            <button id="closeModal">
+                إلغاء
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
